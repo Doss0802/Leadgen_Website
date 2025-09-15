@@ -1,0 +1,602 @@
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+        /* html {
+        overflow-x: hidden;
+    } */
+        
+        body {
+            overflow-x: hidden;
+        }
+        /* HEADER*/
+        
+        .header {
+            background-color: rgb(42, 41, 41);
+            display: flex;
+            padding: 22px;
+            position: sticky;
+            top: 0%;
+            width: 1500px;
+        }
+        
+        .headercontent {
+            position: relative;
+            top: 10px;
+            left: 700px;
+            color: #c5a47e;
+            text-decoration: none;
+        }
+        
+        .headimg {
+            position: relative;
+            left: 150px;
+        }
+        
+        .headspec {
+            color: #c5a47e;
+            position: relative;
+            right: 130px;
+        }
+        
+        a {
+            margin-right: 22px;
+            text-decoration: none;
+        }
+        /* hero */
+        
+        .herocontent {
+            border: solid rgb(172, 143, 104);
+            border-width: 4px;
+            width: 350px;
+            height: 190px;
+            padding: 80px;
+            /* position: absolute; */
+            margin-top: 300px;
+        }
+        
+        .heroimg {
+            display: flex;
+        }
+        
+        .herotext {
+            color: white;
+        }
+        
+        .herocontent {
+            margin-left: 200px;
+        }
+        
+        .sec-hero {
+            background-image: url(Bg-image/travel-slider-01.jpg);
+            height: 900px;
+        }
+        /* ABOUT */
+        
+        .aboutsec {
+            background-color: rgb(32, 31, 31);
+            height: 700px;
+        }
+        
+        .aboutimg {
+            padding-left: 830px;
+            padding-top: 110px;
+            width: 20px;
+            height: 80px;
+        }
+        
+        .content1 {
+            color: #c5a47e;
+            font-size: 40px;
+            margin-bottom: 1000px;
+        }
+        
+        .p1text {
+            padding-left: 175px;
+        }
+        
+        .content2 {
+            width: 720px;
+        }
+        
+        .p2text {
+            color: rgb(95, 94, 94);
+            font-size: 21px;
+            margin-top: 35px;
+            margin-left: 176px;
+            margin-right: 50px;
+            width: 500px;
+        }
+        
+        .p3text {
+            color: rgb(95, 94, 94);
+            font-size: 17px;
+            margin-top: 20px;
+            margin-left: 176px;
+            margin-right: 50px;
+            line-height: 25px;
+        }
+        
+        .content3 {
+            width: 710px;
+        }
+        
+        .look-more-button {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+        /* button */
+        
+        .button {
+            width: 500px;
+        }
+        
+        .btnspc {
+            margin-left: 200px;
+            border: solid #c5a47e;
+            border-radius: 50px;
+            background-color: rgb(42, 41, 41);
+            padding: 10px;
+            margin-top: 35px;
+            margin-left: 175px;
+        }
+        
+        .btntext {
+            color: #c5a47e;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+        /* Interior design */
+        
+        .interior {
+            display: flex;
+        }
+        
+        .section {
+            background-color: #282828;
+            color: rgb(95, 94, 94);
+            width: 40%;
+            padding: 50px;
+        }
+        
+        .heading h1 {
+            color: #c5a47e;
+            font-size: 50px;
+            margin-bottom: 20px;
+            margin-top: 200px;
+        }
+        
+        .heading p {
+            color: rgb(95, 94, 94);
+            font-size: 18px;
+        }
+        
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .feature {
+            flex: 1 1 40%;
+        }
+        
+        .feature h2 {
+            color: #aaa;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        
+        .feature p {
+            color: rgb(95, 94, 94);
+            font-size: 16px;
+        }
+        /* Right side Image */
+        
+        .img {
+            background-image: url("Bg-image/hero-bg22.jpg");
+            background-size: cover;
+            background-position: center;
+            width: 60%;
+            height: 900px;
+        }
+        /* Our Services */
+        
+        .services {
+            background-color: rgb(32, 31, 31);
+            height: 900px;
+        }
+        
+        .services-heading {
+            color: #c5a47e;
+            font-size: 40px;
+            padding-top: 140px;
+        }
+        
+        .services-text {
+            color: rgb(95, 94, 94);
+        }
+        
+        .images {
+            display: flex;
+            margin-top: 70px;
+        }
+        
+        .commercial-design {
+            margin-left: 140px;
+            margin-right: 80px;
+            height: 350px;
+            background-color: black;
+            line-height: 21px;
+        }
+        
+        .office-design {
+            margin-right: 80px;
+            height: 350px;
+            background-color: black;
+            line-height: 21px;
+        }
+        
+        .residental-design {
+            margin-right: 80px;
+            height: 350px;
+            background-color: black;
+            line-height: 21px;
+        }
+        
+        .hospitally-design {
+            height: 350px;
+            background-color: black;
+            line-height: 21px;
+        }
+        
+        .get-quotation {
+            background: #000;
+            height: 150px;
+            margin-top: 110px;
+        }
+        
+        .get-text {
+            color: white;
+            font-size: 30px;
+            margin-left: 410px;
+            padding-top: 50px;
+        }
+        
+        .get-button {
+            color: white;
+            background-color: #c5a47e;
+            border-radius: 100px;
+            height: 40px;
+            width: 130px;
+        }
+        /* Projects */
+        
+        .project-text {
+            color: #c5a47e;
+            padding-top: 150px;
+            margin-left: 655px;
+            font-size: 35px;
+        }
+        
+        .product-img {
+            flex-direction: row;
+            flex-wrap: wrap;
+            height: 900px;
+            margin-top: 85px;
+        }
+        
+        .product-img img {
+            height: 500px;
+            width: 504px;
+        }
+        /* Hover effect for project images */
+        
+        .product-img {
+            display: flex;
+            flex-wrap: wrap;
+            cursor: pointer;
+        }
+        
+        .product-img img {
+            display: block;
+            object-fit: cover;
+            transition: transform 0.35s ease, filter 0.35s ease, box-shadow 0.35s ease;
+        }
+        
+        .product-img img:hover {
+            transform: scale(1.04);
+            filter: brightness(0.85);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+        }
+        
+        .customer {
+            display: flex;
+            margin-top: 200px;
+        }
+        
+        .projects-completed {
+            margin-left: 240px;
+            margin-right: 180px;
+            height: 350px;
+            line-height: 21px;
+        }
+        
+        .happy-clients {
+            margin-right: 180px;
+            height: 350px;
+            line-height: 21px;
+        }
+        
+        .cups-of-coffee {
+            margin-right: 180px;
+            height: 350px;
+            line-height: 21px;
+        }
+        
+        .hours-worked {
+            height: 350px;
+            line-height: 21px;
+            margin-right: 50px;
+        }
+        
+        hr {
+            background-color: #c5a47e;
+        }
+        
+        .img-two {
+            background-image: url(Bg-image/fitness-about-bg.jpg);
+            height: 700px;
+            background-size: 100% 100%;
+        }
+        
+        .two-content {
+            border: solid black;
+        }
+        
+        .two-content {
+            background-color: #000;
+            height: 700px;
+            width: 475px;
+            margin-left: 350px;
+        }
+        
+        .contetn-text {
+            color: #c5a47e;
+            font-size: 40px;
+            padding-top: 150px;
+            padding-left: 68px;
+        }
+        
+        .img-button {
+            color: white;
+            background-color: #c5a47e;
+            height: 40px;
+            width: 130px;
+            margin-left: 64px;
+            border-radius: 15px;
+            margin-top: 35px;
+        }
+        /* CLIENTS */
+        
+        .clients-section {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #282828;
+        }
+        
+        .clients-section h2 {
+            font-size: 32px;
+            color: #c5a47e;
+            margin-bottom: 20px;
+        }
+        
+        .clients-section {
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #1c1c1c;
+            margin-top: 400px;
+        }
+        
+        .clients-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .clients-logos img {
+            max-height: 150px;
+        }
+        
+        .clint-img {
+            background-image: url(Bg-image/hero-bg4.jpg);
+            height: 700px;
+        }
+        
+        .client-text {
+            font-size: 47px;
+            padding-top: 230px;
+            padding-left: 250px;
+        }
+        /* Latest blog */
+        
+        .blog-section {
+            background-color: rgb(32, 31, 31);
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        .blog-title {
+            font-size: 36px;
+            color: #c5a47e;
+            margin-bottom: 15px;
+        }
+        
+        .blog-subtitle {
+            max-width: 800px;
+            margin: 0 auto 60px;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #bbb;
+        }
+        
+        .blog-cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .blog-card {
+            width: 300px;
+            padding: 0 0 20px;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: left;
+        }
+        
+        .blog-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .blog-card h3 {
+            font-size: 18px;
+            font-weight: bold;
+            color: #c5a47e;
+            padding: 15px;
+            text-transform: uppercase;
+        }
+        
+        .blog-card p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #aaa;
+            padding: 0 15px 15px;
+        }
+        
+        .blog-p {
+            font-size: medium;
+        }
+        /* CONTACT */
+        
+        .contact-section {
+            background-color: rgb(42, 41, 41);
+            color: #ddd;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .contact-title {
+            font-size: 36px;
+            color: #d4a373;
+            margin-bottom: 40px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+        
+        .info-box {
+            text-align: center;
+            max-width: 250px;
+        }
+        
+        .info-box i {
+            font-size: 30px;
+            color: #d4a373;
+            margin-bottom: 15px;
+        }
+        
+        .info-box p {
+            font-size: 14px;
+            color: #bbb;
+            line-height: 1.6;
+        }
+        
+        .contact-form {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .form-left,
+        .form-right {
+            flex: 1;
+            min-width: 280px;
+        }
+        
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            outline: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .contact-form textarea {
+            height: 150px;
+            resize: none;
+        }
+        
+        .contact-form button {
+            background-color: #d4a373;
+            border: none;
+            padding: 12px 25px;
+            font-size: 14px;
+            color: #fff;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: 0.3s ease;
+        }
+        
+        .form-right {
+            margin-left: 100px;
+        }
+        /* footer */
+        
+        .footer {
+            background-color: #1c1c1c;
+            color: #bbb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 60px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-logo {
+            height: 40px;
+        }
+        
+        .footer-center p {
+            font-size: 14px;
+            color: #999;
+        }
+        
+        .footer-center a {
+            color: #d4a373;
+            text-decoration: none;
+        }
+        
+        .footer-right a {
+            color: #d4a373;
+            margin-left: 15px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
